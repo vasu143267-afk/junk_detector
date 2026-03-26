@@ -1,0 +1,18 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Junk Detector",
+            "type": "shell",
+            "command": "& \"c:\\Users\\pv417\\Downloads\\project 2\\.venv\\Scripts\\python.exe\" \"c:\\Users\\pv417\\Downloads\\project 2\\junk_detector.py\"",
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
